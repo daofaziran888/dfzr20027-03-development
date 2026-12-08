@@ -1,10 +1,13 @@
 const prefix = `field-notebook:${self.registration.scope}:`;
-const cacheName = prefix + "a626b2a543523bc9";
+const cacheName = prefix + "detour-route-v2";
 const assets = [
   "./index.html",
   "./desk.css",
   "./main.js",
   "./client.js",
+  "./route.js",
+  "./route-store.js",
+  "./seed-data.js",
   "./manifest.webmanifest",
   "./icon-192.png",
   "./icon-512.png",
